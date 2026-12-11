@@ -18,12 +18,12 @@ from CapsuleSDK.Device import Device, Device_Connection_Status
 from CapsuleSDK.DeviceLocator import DeviceLocator
 from CapsuleSDK.DeviceType import DeviceType
 
-DEVICE_TYPE = DeviceType.Noise
+DEVICE_TYPE = DeviceType.Band
 BIPOLAR_CHANNELS = False
-TARGET_SERIAL = None
+TARGET_SERIAL = '822589'
 EEG_SECONDS = 5
-P2P_WINDOW_SECONDS = 0.5
-P2P_THRESHOLD = 0.00004
+P2P_WINDOW_SECONDS = 0.25
+P2P_THRESHOLD = 4e-4
 UPDATE_MS = 100
 
 BLE_DEVICE_NAME = "neuro_car_red"
